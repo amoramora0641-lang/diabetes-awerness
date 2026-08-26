@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Diabetes Awareness project</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo"> SweetLife</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#types">Types</a></li>
+                <li><a href="#tips">Healthy Habits</a></li>
+                <li><a href="#checker">Risk Checker</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Empowering Lives Through <span>Diabetes Awareness</span></h1>
+            <p>Understand the risks, recognize the symptoms, and adopt healthy lifestyle choices to prevent or manage diabetes effectively.</p>
+            <a href="#checker" class="btn">Take Risk Assessment</a>
+        </div>
+    </section>
+
+    <div class="container">
+
+        <section id="about">
+            <h2 class="section-title">What is Diabetes?</h2>
+            <div class="about-card">
+                <p>
+                    Diabetes is a chronic health condition that affects how your body turns food into energy. Most of the food you eat is broken down into sugar (glucose) and released into your bloodstream. When your blood sugar goes up, it signals your pancreas to release insulin—a key that lets blood sugar into your body's cells for use as energy. With diabetes, your body doesn’t make enough insulin or can’t use it as well as it should.
+                </p>
+                <div style="margin-top: 2rem;">
+                    <a href="insulin.html" class="btn">Learn More About Insulin & Treatments →</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="types">
+            <h2 class="section-title">Primary Types of Diabetes</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Type 1 Diabetes</h3>
+                    <p>An autoimmune reaction where the body attacks itself, stopping insulin production entirely. Usually diagnosed in children and young adults.</p>
+                </div>
+                <div class="card type-2">
+                    <h3>Type 2 Diabetes</h3>
+                    <p>The body doesn't use insulin well and can't keep blood sugar at normal levels. It develops over years and is often linked to lifestyle factors.</p>
+                </div>
+                <div class="card gestational">
+                    <h3>Gestational Diabetes</h3>
+                    <p>Develops in some women during pregnancy. It usually disappears after delivery, but increases the risk of type 2 diabetes later in life.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tips">
+            <h2 class="section-title">Prevention & Healthy Habits</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <h3>Balanced Nutrition</h3>
+                    <p>Focus on whole grains, fresh vegetables, lean proteins, and healthy fats while limiting sugary beverages and processed foods.</p>
+                </div>
+                <div class="card">
+                    <h3> Regular Physical Activity</h3>
+                    <p>Aim for at least 30 minutes of moderate aerobic exercise, like brisk walking, cycling, or swimming, most days of the week.</p>
+                </div>
+                <div class="card">
+                    <h3> Routine Health Screenings</h3>
+                    <p>Regularly check your blood glucose, blood pressure, and cholesterol levels, especially if you have a family history.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="checker">
+            <h2 class="section-title">Quick Risk Estimator</h2>
+            <div class="checker-box">
+                <form id="riskForm">
+                    <div class="form-group">
+                        <label for="age">Are you over the age of 45?</label>
+                        <select id="age" required>
+                            <option value="no">No</option>
+                            <option value="yes">Yes</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="family">Do you have a family history of diabetes?</label>
+                        <select id="family" required>
+                            <option value="no">No</option>
+                            <option value="yes">Yes</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="activity">Do you engage in regular physical exercise?</label>
+                        <select id="activity" required>
+                            <option value="yes">Yes (At least 3 times a week)</option>
+                            <option value="no">No (Mostly sedentary)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Check Risk Status</button>
+                </form>
+                <div id="result-box"></div>
+            </div>
+        </section>
+    </div>
+    <footer>
+        <p>&copy; 2026 SweetLife Diabetes Awareness Project. Designed for educational purposes.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
